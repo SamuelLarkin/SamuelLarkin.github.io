@@ -21,7 +21,8 @@ publication_short: "NParc"
 
 # Abstract
 abstract: >
-  This report describes experiments on continual learning for Parliamentary Neural Machine Translation systems used to automatically translate between English (EN) and French (FR). The goal is to provide a proofof- concept of a simple approach to continual learning—a process in which new translations are used to regularly iteratively update a translation model, better incorporating new terminology and changes in preferred translations—in the setting of machine translation for the House of Commons of Canada.
+  This report describes experiments on continual learning for Parliamentary Neural Machine Translation systems used to automatically translate between English (EN) and French (FR).
+  The goal is to provide a proof of - concept of a simple approach to continual learning — a process in which new translations are used to regularly iteratively update a translation model, better incorporating new terminology and changes in preferred translations—in the setting of machine translation for the House of Commons of Canada.
 
 # DOI (Digital Object Identifier)
 doi: "10.4224/40003539"
